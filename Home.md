@@ -15,7 +15,7 @@ http://ocanvas.org
 # JS NINJA TIPS
 https://github.com/airbnb/javascript#types
 
-# RESSOUCES
+# RESSOURCES
 http://www.javascriptoo.com/examples
 
 # ARTICLES
